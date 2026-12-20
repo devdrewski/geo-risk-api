@@ -1,0 +1,73 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_name": "Jabi Lake & Floodplain Buffer",
+        "risk_level": "HIGH"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.415,
+              9.06
+            ],
+            [
+              7.445,
+              9.06
+            ],
+            [
+              7.445,
+              9.085
+            ],
+            [
+              7.415,
+              9.085
+            ],
+            [
+              7.415,
+              9.06
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_name": "Wuse II Central Drainage Corridor",
+        "risk_level": "MODERATE"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.45,
+              9.065
+            ],
+            [
+              7.49,
+              9.065
+            ],
+            [
+              7.49,
+              9.095
+            ],
+            [
+              7.45,
+              9.095
+            ],
+            [
+              7.45,
+              9.065
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

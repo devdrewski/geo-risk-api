@@ -1,0 +1,6 @@
+id,lat,lon,category,date,severity
+1,9.072,7.475,flooding,2026-08-12,high
+2,9.078,7.468,drainage_block,2026-08-12,medium
+3,9.064,7.432,flooding,2026-08-13,high
+4,,7.490,erosion,2026-08-14,low
+5,9.081,7.482,flooding,2026-08-14,high
