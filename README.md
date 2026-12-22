@@ -7,7 +7,7 @@ GeoRisk API is a REST service that takes a geographic coordinate and returns the
 ---
 
 ## Table of Contents
-jlong83@uwo.ca
+
 1. [The Problem](#the-problem)
 2. [The Solution](#the-solution)
 3. [Who Is This For?](#who-is-this-for)
